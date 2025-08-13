@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tag CSS Lengkap</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 20px;
+    }
+    h1 {
+        background: #173a42;
+        color: rgb(184, 140, 140);
+        padding: 10px;
+        border-radius: 5px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 40px;
+    }
+    th, td {
+        border: 1px solid #ccc;
+        padding: 10px;
+        vertical-align: top;
+    }
+    th {
+        background: #333;
+        color: white;
+    }
+    tr:nth-child(even) {
+        background: #f9f9f9;
+    }
+    code {
+        background: #eee;
+        padding: 2px 4px;
+        border-radius: 3px;
+    }
+    .contoh-box {
+        padding: 10px;
+        background: lightgray;
+        display: inline-block;
+    }
+    footer{ background: #333; color: white; text-align: center;}
+</style>
+</head>
+<body>
+
+<h1>📘 Buku Catatan CSS Interaktif</h1>
+
+<table>
+    <tr>
+        <th>Properti CSS</th>
+        <th>Fungsi</th>
+        <th>Contoh Kode</th>
+        <th>Hasil</th>
+    </tr>
+
+    <tr>
+        <td><code>color</code></td>
+        <td>Mengatur warna teks</td>
+        <td><code>color: red;</code></td>
+        <td style="color:red;">Teks merah</td>
+    </tr>
+
+    <tr>
+        <td><code>font-size</code></td>
+        <td>Mengatur ukuran teks</td>
+        <td><code>font-size: 24px;</code></td>
+        <td style="font-size:24px;">Teks besar</td>
+    </tr>
+
+    <tr>
+        <td><code>background-color</code></td>
+        <td>Mengatur warna latar belakang</td>
+        <td><code>background-color: yellow;</code></td>
+        <td style="background-color:yellow;">Kotak kuning</td>
+    </tr>
+
+    <tr>
+        <td><code>border</code></td>
+        <td>Memberi garis tepi</td>
+        <td><code>border: 2px solid blue;</code></td>
+        <td style="border:2px solid blue;">Border biru</td>
+    </tr>
+
+    <tr>
+        <td><code>border-radius</code></td>
+        <td>Membuat sudut melengkung</td>
+        <td><code>border-radius: 10px;</code></td>
+        <td style="border:2px solid black; border-radius:10px;">Sudut melengkung</td>
+    </tr>
+
+    <tr>
+        <td><code>margin</code></td>
+        <td>Memberi jarak luar</td>
+        <td><code>margin: 20px;</code></td>
+        <td>
+            <div style="background:lightblue; margin:20px;">Jarak luar 20px</div>
+        </td>
+    </tr>
+
+    <tr>
+        <td><code>padding</code></td>
+        <td>Memberi jarak dalam</td>
+        <td><code>padding: 15px;</code></td>
+        <td style="background:lightgreen; padding:15px;">Jarak dalam 15px</td>
+    </tr>
+
+    <tr>
+        <td><code>box-shadow</code></td>
+        <td>Memberi bayangan kotak</td>
+        <td><code>box-shadow: 5px 5px 10px gray;</code></td>
+        <td style="box-shadow:5px 5px 10px gray; padding:10px;">Bayangan kotak</td>
+    </tr>
+
+    <tr>
+        <td><code>text-shadow</code></td>
+        <td>Memberi bayangan teks</td>
+        <td><code>text-shadow: 2px 2px 5px black;</code></td>
+        <td style="text-shadow:2px 2px 5px black;">Bayangan teks</td>
+    </tr>
+
+    <tr>
+        <td><code>opacity</code></td>
+        <td>Menentukan tingkat transparansi</td>
+        <td><code>opacity: 0.5;</code></td>
+        <td style="background:red; opacity:0.5;">Transparan 50%</td>
+    </tr>
+
+    <tr>
+        <td><code>display</code></td>
+        <td>Mengatur jenis tampilan elemen</td>
+        <td><code>display: inline;</code></td>
+        <td><div style="display:inline; background:lightcoral;">Kotak 1</div> <div style="display:inline; background:lightblue;">Kotak 2</div></td>
+    </tr>
+
+    <tr>
+        <td><code>flexbox</code></td>
+        <td>Membuat layout fleksibel</td>
+        <td><code>display:flex; justify-content:center;</code></td>
+        <td>
+            <div style="display:flex; justify-content:center; gap:10px;">
+                <div style="background:orange; padding:5px;">A</div>
+                <div style="background:lightgreen; padding:5px;">B</div>
+            </div>
+        </td>
+    </tr>
+
+    <tr>
+        <td><code>transform</code></td>
+        <td>Memutar, memperbesar, memindahkan elemen</td>
+        <td><code>transform: rotate(15deg);</code></td>
+        <td style="background:lightpink; padding:5px; transform:rotate(15deg);">Diputar</td>
+    </tr>
+
+    <tr>
+        <td><code>transition</code></td>
+        <td>Memberi efek transisi halus</td>
+        <td><code>transition: all 0.5s;</code></td>
+        <td>
+            <div style="background:skyblue; padding:5px; transition:all 0.5s;" onmouseover="this.style.background='blue';" onmouseout="this.style.background='skyblue';">Hover saya</div>
+        </td>
+    </tr>
+
+</table>
+<footer>
+    &copy; 2025 Tag Elemen CSS - Dibuat oleh alipyy
+</footer>
+
+</body>
+</html>
